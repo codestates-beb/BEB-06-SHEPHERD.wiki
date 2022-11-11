@@ -9,7 +9,7 @@
 
 서버
 * 각 네트워크 참여자(회사)별 노드
-* API 서버
+* Express JS를 통한 API 서버
 
 # Recommended
 
